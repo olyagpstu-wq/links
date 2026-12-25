@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Personal Agent</string>
+    <string name="accessibility_service_description">
+        Personal Agent uses this permission ONLY while you are actively giving it a
+        command in its own app window. It reads what is on screen and taps/types/scrolls
+        only to carry out the exact task you typed or spoke. It never acts on its own,
+        never runs in the background without your request, and you can stop it at any
+        time with the Stop button.
+    </string>
+</resources>
